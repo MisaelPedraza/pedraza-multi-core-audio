@@ -1,0 +1,20 @@
+# CMake generation dependency list for this directory.
+C:/Program Files/MATLAB/R2024a/bin/win64/cmake/share/cmake-3.25/Modules/CMakeCXXInformation.cmake
+C:/Program Files/MATLAB/R2024a/bin/win64/cmake/share/cmake-3.25/Modules/CMakeCommonLanguageInclude.cmake
+C:/Program Files/MATLAB/R2024a/bin/win64/cmake/share/cmake-3.25/Modules/CMakeGenericSystem.cmake
+C:/Program Files/MATLAB/R2024a/bin/win64/cmake/share/cmake-3.25/Modules/CMakeInitializeConfigs.cmake
+C:/Program Files/MATLAB/R2024a/bin/win64/cmake/share/cmake-3.25/Modules/CMakeLanguageInformation.cmake
+C:/Program Files/MATLAB/R2024a/bin/win64/cmake/share/cmake-3.25/Modules/CMakeRCInformation.cmake
+C:/Program Files/MATLAB/R2024a/bin/win64/cmake/share/cmake-3.25/Modules/CMakeSystemSpecificInformation.cmake
+C:/Program Files/MATLAB/R2024a/bin/win64/cmake/share/cmake-3.25/Modules/CMakeSystemSpecificInitialize.cmake
+C:/Program Files/MATLAB/R2024a/bin/win64/cmake/share/cmake-3.25/Modules/Compiler/CMakeCommonCompilerMacros.cmake
+C:/Program Files/MATLAB/R2024a/bin/win64/cmake/share/cmake-3.25/Modules/Compiler/MSVC-CXX.cmake
+C:/Program Files/MATLAB/R2024a/bin/win64/cmake/share/cmake-3.25/Modules/Compiler/MSVC.cmake
+C:/Program Files/MATLAB/R2024a/bin/win64/cmake/share/cmake-3.25/Modules/Platform/Windows-MSVC-CXX.cmake
+C:/Program Files/MATLAB/R2024a/bin/win64/cmake/share/cmake-3.25/Modules/Platform/Windows-MSVC.cmake
+C:/Program Files/MATLAB/R2024a/bin/win64/cmake/share/cmake-3.25/Modules/Platform/Windows.cmake
+C:/Program Files/MATLAB/R2024a/bin/win64/cmake/share/cmake-3.25/Modules/Platform/WindowsPaths.cmake
+C:/Users/misae/Documents/pedraza-multi-core-audio/pedraza-multi-core-audio/CMakeLists.txt
+D:/pedraza-multi-core-audio/build-audioflow-mvp/CMakeFiles/3.25.0/CMakeCXXCompiler.cmake
+D:/pedraza-multi-core-audio/build-audioflow-mvp/CMakeFiles/3.25.0/CMakeRCCompiler.cmake
+D:/pedraza-multi-core-audio/build-audioflow-mvp/CMakeFiles/3.25.0/CMakeSystem.cmake

@@ -1,0 +1,3 @@
+D:/pedraza-multi-core-audio/audioflow-step2/build/CMakeFiles/audioflow.dir
+D:/pedraza-multi-core-audio/audioflow-step2/build/CMakeFiles/ALL_BUILD.dir
+D:/pedraza-multi-core-audio/audioflow-step2/build/CMakeFiles/ZERO_CHECK.dir

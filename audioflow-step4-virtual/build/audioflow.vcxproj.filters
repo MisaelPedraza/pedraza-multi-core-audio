@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="D:\pedraza-multi-core-audio\audioflow-step4-virtual\engine\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\pedraza-multi-core-audio\audioflow-step4-virtual\engine\wasapi\loopback.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\pedraza-multi-core-audio\audioflow-step4-virtual\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{C5582F59-2326-3BD5-8626-C560817FD106}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

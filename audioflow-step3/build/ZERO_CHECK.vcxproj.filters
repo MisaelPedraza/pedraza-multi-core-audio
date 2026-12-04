@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\pedraza-multi-core-audio\audioflow-step3\build\CMakeFiles\173cfb497fa08b57c919a1922e2fe08e\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{6CC73C9E-8347-3030-B6C3-AC3FD5A5C59A}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

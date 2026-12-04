@@ -1,0 +1,10 @@
+^D:\PEDRAZA-MULTI-CORE-AUDIO\AUDIOFLOW-STEP3\BUILD\CMAKEFILES\173CFB497FA08B57C919A1922E2FE08E\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\MATLAB\R2024a\bin\win64\cmake\bin\cmake.exe" -SD:/pedraza-multi-core-audio/audioflow-step3 -BD:/pedraza-multi-core-audio/audioflow-step3/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/pedraza-multi-core-audio/audioflow-step3/build/AudioFlow.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
